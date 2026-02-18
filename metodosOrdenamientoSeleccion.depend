@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1771372885 source:c:\unlam\topicos2026\modelodeparcial\metodosordenamientoseleccion\main.c
+	"funciones.h"
+
+1771372568 c:\unlam\topicos2026\modelodeparcial\metodosordenamientoseleccion\funciones.h
+	<stdio.h>
+	<stdlib.h>
+	"estructuras.h"
+	"string.h"
+
+1771372599 source:c:\unlam\topicos2026\modelodeparcial\metodosordenamientoseleccion\funciones.c
+	"funciones.h"
+
+1771370636 c:\unlam\topicos2026\modelodeparcial\metodosordenamientoseleccion\estructuras.h
+
+1771372568 source:c:\unlam\topicos2026\modelodeparcial\metodosordenamientoseleccion\funcionesvectda.c
+	"funciones.h"
+	"estructuras.h"
+
